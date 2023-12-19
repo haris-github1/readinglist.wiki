@@ -11,3 +11,8 @@
 # 2-H 2022
 
 <img width="570" alt="Screenshot 2023-12-18 at 8 03 42 PM" src="https://github.com/haris-github1/readinglist/assets/154295612/5046e252-ab9e-4b55-9d3c-eec666c84099">
+
+# 1-H 2022
+
+<img width="571" alt="Screenshot 2023-12-18 at 8 09 50 PM" src="https://github.com/haris-github1/readinglist/assets/154295612/b3cbb7c5-8384-487d-b486-0fb224438f9e">
+
