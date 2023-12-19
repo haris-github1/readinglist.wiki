@@ -24,4 +24,3 @@
 
 <img width="571" alt="Screenshot 2023-12-18 at 8 17 36 PM" src="https://github.com/haris-github1/readinglist/assets/154295612/d36f08de-1647-4b30-8e07-63614c3c04e3">
 
-
