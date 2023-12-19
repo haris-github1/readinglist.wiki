@@ -4,6 +4,6 @@
 
 
 
-**1-H 2023**
+# 1-H 2023
 
 <img width="570" alt="Screenshot 2023-12-18 at 7 29 50 PM" src="https://github.com/haris-github1/readinglist/assets/154295612/8cd83420-3882-46bf-aa7e-22a2a3f0195b">
