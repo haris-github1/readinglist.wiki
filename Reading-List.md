@@ -1,6 +1,6 @@
 # 2-H 2024
 
-<img width="498" alt="1H-2024" src="https://github.com/haris-github1/readinglist/assets/154295612/8530bdf7-49c5-4a2e-b005-f4b1ff9b7de7">
+<img width="498" alt="Screenshot 2024-12-25 at 10 07 51 AM" src="https://github.com/user-attachments/assets/ced53b37-cc5f-4f97-a000-4a6f40a29709" />
 
 # 1-H 2024
 
