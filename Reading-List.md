@@ -1,5 +1,5 @@
 # 2026
-<img width="551" height="433" alt="Screenshot 2026-11-28 at 8 43 34 AM" src="https://github.com/user-attachments/assets/e568f7c2-9940-4d73-8b4e-2163737d5f97" />
+<img width="738" height="582" alt="Screenshot 2026-11-28 at 8 43 34 AM" src="https://github.com/user-attachments/assets/e568f7c2-9940-4d73-8b4e-2163737d5f97" />
 
 # 1-H 2025
 <img width="738" height="582" alt="Screenshot 2025-07-18 at 5 43 08 PM" src="https://github.com/user-attachments/assets/7a478acf-6724-49cd-9cde-41ffe4d0b5a1" />
